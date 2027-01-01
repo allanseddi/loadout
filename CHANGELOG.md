@@ -21,5 +21,5 @@ All notable changes to Loadout are documented in this file. The project follows
 - Reversible registry tweaks with original-value backups.
 - WPF interface, structured logging, automated tests, and CI.
 
-[Unreleased]: https://github.com/Zedoww/loadout/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/Zedoww/loadout/releases/tag/v0.1.0
+[Unreleased]: https://github.com/allanseddi/loadout/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/allanseddi/loadout/releases/tag/v0.1.0
