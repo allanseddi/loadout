@@ -29,7 +29,7 @@ rejected, regardless of its technical quality.
 ## Getting started
 
 ```bash
-git clone https://github.com/Zedoww/loadout.git
+git clone https://github.com/allanseddi/loadout.git
 cd loadout
 dotnet build
 dotnet test
@@ -74,5 +74,5 @@ test: cover power plan parsing
 
 ## Report a bug or suggest an idea
 
-Open an [issue](https://github.com/Zedoww/loadout/issues) using the appropriate
+Open an [issue](https://github.com/allanseddi/loadout/issues) using the appropriate
 template.
