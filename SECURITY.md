@@ -18,7 +18,7 @@ Project guarantees:
 If you discover a security flaw, **do not open a public issue**.
 
 Instead use
-[GitHub Security Advisories](https://github.com/Zedoww/loadout/security/advisories/new)
+[GitHub Security Advisories](https://github.com/allanseddi/loadout/security/advisories/new)
 for a private report, or contact the maintainer directly.
 
 You can expect:

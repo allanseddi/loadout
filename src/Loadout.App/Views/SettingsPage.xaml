@@ -44,7 +44,7 @@
                     <Run Text="· MIT license" />
                 </TextBlock>
                 <ui:HyperlinkButton Margin="0,8,0,0"
-                                    Content="github.com/Zedoww/loadout"
+                                    Content="github.com/allanseddi/loadout"
                                     NavigateUri="{Binding RepositoryUrl}" />
             </StackPanel>
         </ui:Card>
