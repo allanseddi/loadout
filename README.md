@@ -4,9 +4,9 @@
 
 **A transparent Windows performance toolkit built around safe, reversible changes.**
 
-[![CI](https://github.com/Zedoww/loadout/actions/workflows/ci.yml/badge.svg)](https://github.com/Zedoww/loadout/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/Zedoww/loadout/actions/workflows/codeql.yml/badge.svg)](https://github.com/Zedoww/loadout/actions/workflows/codeql.yml)
-[![Release](https://img.shields.io/github/v/release/Zedoww/loadout?display_name=tag)](https://github.com/Zedoww/loadout/releases)
+[![CI](https://github.com/allanseddi/loadout/actions/workflows/ci.yml/badge.svg)](https://github.com/allanseddi/loadout/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/allanseddi/loadout/actions/workflows/codeql.yml/badge.svg)](https://github.com/allanseddi/loadout/actions/workflows/codeql.yml)
+[![Release](https://img.shields.io/github/v/release/allanseddi/loadout?display_name=tag)](https://github.com/allanseddi/loadout/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-22c55e.svg)](LICENSE)
 [![.NET 9](https://img.shields.io/badge/.NET-9.0-512BD4.svg)](https://dotnet.microsoft.com/)
 
@@ -57,7 +57,7 @@ system logic independently testable.
 Requirements: Windows 10 or 11 and the [.NET 9 SDK](https://dotnet.microsoft.com/download/dotnet/9.0).
 
 ```powershell
-git clone https://github.com/Zedoww/loadout.git
+git clone https://github.com/allanseddi/loadout.git
 cd loadout
 dotnet restore Loadout.sln
 dotnet build Loadout.sln --configuration Release --no-restore
@@ -71,7 +71,7 @@ for power-plan, registry, process, restore-point, and hardware-sensor access.
 ## Install a release
 
 Download the ZIP and matching SHA-256 checksum from
-[GitHub Releases](https://github.com/Zedoww/loadout/releases). Verify the archive
+[GitHub Releases](https://github.com/allanseddi/loadout/releases). Verify the archive
 before extracting it:
 
 ```powershell
